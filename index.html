@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secure Messaging App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🔐 Secure Messaging App</h1>
+        <p class="subtitle">
+            AES + RSA Hybrid Encryption
+        </p>
+
+        <div class="card">
+
+            <label>Enter Your Message</label>
+
+            <textarea id="message"
+                placeholder="Type your secret message here..."></textarea>
+
+            <button onclick="encryptMessage()">
+                🔒 Encrypt Message
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>🔐 Encryption Result</h2>
+
+            <label>Encrypted Message</label>
+            <textarea id="encryptedMessage" readonly></textarea>
+
+            <label>RSA Encrypted AES Key</label>
+            <textarea id="encryptedKey" readonly></textarea>
+
+        </div>
+
+        <div class="card">
+
+            <h2>🔓 Decryption</h2>
+
+            <button onclick="decryptMessage()">
+                🔓 Decrypt Message
+            </button>
+
+            <label>Original Message</label>
+            <textarea id="decryptedMessage" readonly></textarea>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
